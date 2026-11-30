@@ -1,5 +1,5 @@
 {
- "fetched": 1795926818.9277186,
+ "fetched": 1796014015.475418,
  "players": {
   "Cube": {
    "contract": "2027-11-16",
@@ -371,11 +371,6 @@
    "team": "Hanwha Life Esports",
    "league": "LCK"
   },
-  "Delight": {
-   "contract": "2027-11-15",
-   "team": "Hanwha Life Esports",
-   "league": "LCK"
-  },
   "Mowgli": {
    "contract": "2027-11-15",
    "team": "Hanwha Life Esports",
@@ -387,16 +382,6 @@
    "league": "LCK"
   },
   "Siwoo": {
-   "contract": "2027-11-15",
-   "team": "Dplus Kia",
-   "league": "LCK"
-  },
-  "Lucid": {
-   "contract": "2027-11-15",
-   "team": "Dplus Kia",
-   "league": "LCK"
-  },
-  "Career": {
    "contract": "2027-11-15",
    "team": "Dplus Kia",
    "league": "LCK"
@@ -501,6 +486,11 @@
    "team": "HANJIN BRION",
    "league": "LCK"
   },
+  "Zeus": {
+   "contract": "2029-11-19",
+   "team": "T1",
+   "league": "LCK"
+  },
   "Oner": {
    "contract": "2028-11-20",
    "team": "T1",
@@ -521,17 +511,27 @@
    "team": "T1",
    "league": "LCK"
   },
+  "Painter": {
+   "contract": "2027-11-15",
+   "team": "T1",
+   "league": "LCK"
+  },
+  "Roach": {
+   "contract": "2027-11-15",
+   "team": "T1",
+   "league": "LCK"
+  },
+  "Easyhoon": {
+   "contract": "2027-11-15",
+   "team": "T1",
+   "league": "LCK"
+  },
   "Chovy": {
    "contract": "2027-11-15",
    "team": "Gen.G",
    "league": "LCK"
   },
   "Ruler": {
-   "contract": "2027-11-15",
-   "team": "Gen.G",
-   "league": "LCK"
-  },
-  "Duro": {
    "contract": "2027-11-15",
    "team": "Gen.G",
    "league": "LCK"
@@ -606,12 +606,32 @@
    "team": "BNK FEARX",
    "league": "LCK"
   },
+  "Lancer": {
+   "contract": "2027-11-15",
+   "team": "BNK FEARX",
+   "league": "LCK"
+  },
+  "Grizzly": {
+   "contract": "2027-11-15",
+   "team": "BNK FEARX",
+   "league": "LCK"
+  },
+  "Berr": {
+   "contract": "2027-11-15",
+   "team": "BNK FEARX",
+   "league": "LCK"
+  },
   "Rather": {
    "contract": "2028-11-20",
    "team": "BNK FEARX",
    "league": "LCK"
   },
   "Lira": {
+   "contract": "2027-11-15",
+   "team": "BNK FEARX",
+   "league": "LCK"
+  },
+  "Key": {
    "contract": "2027-11-15",
    "team": "BNK FEARX",
    "league": "LCK"
@@ -1862,11 +1882,6 @@
    "league": "LEC"
   },
   "Chonocleas": {
-   "contract": "2026-11-16",
-   "team": "PCIFIC Esports",
-   "league": "LEC"
-  },
-  "Zeus": {
    "contract": "2026-11-16",
    "team": "PCIFIC Esports",
    "league": "LEC"
@@ -3515,15 +3530,6 @@
   },
   {
    "league": "LCK",
-   "player": "Delight",
-   "team": "Hanwha Life Esports",
-   "tri": "",
-   "role": "",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
-  },
-  {
-   "league": "LCK",
    "player": "Mowgli",
    "team": "Hanwha Life Esports",
    "tri": "",
@@ -3543,24 +3549,6 @@
   {
    "league": "LCK",
    "player": "Siwoo",
-   "team": "Dplus Kia",
-   "tri": "",
-   "role": "",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
-  },
-  {
-   "league": "LCK",
-   "player": "Lucid",
-   "team": "Dplus Kia",
-   "tri": "",
-   "role": "",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
-  },
-  {
-   "league": "LCK",
-   "player": "Career",
    "team": "Dplus Kia",
    "tri": "",
    "role": "",
@@ -3749,6 +3737,15 @@
   },
   {
    "league": "LCK",
+   "player": "Zeus",
+   "team": "T1",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 19, 2029",
+   "contract": "2029-11-19"
+  },
+  {
+   "league": "LCK",
    "player": "Oner",
    "team": "T1",
    "tri": "",
@@ -3785,6 +3782,33 @@
   },
   {
    "league": "LCK",
+   "player": "Painter",
+   "team": "T1",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Roach",
+   "team": "T1",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Easyhoon",
+   "team": "T1",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
    "player": "Chovy",
    "team": "Gen.G",
    "tri": "",
@@ -3795,15 +3819,6 @@
   {
    "league": "LCK",
    "player": "Ruler",
-   "team": "Gen.G",
-   "tri": "",
-   "role": "",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
-  },
-  {
-   "league": "LCK",
-   "player": "Duro",
    "team": "Gen.G",
    "tri": "",
    "role": "",
@@ -3947,6 +3962,33 @@
   },
   {
    "league": "LCK",
+   "player": "Lancer",
+   "team": "BNK FEARX",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Grizzly",
+   "team": "BNK FEARX",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Berr",
+   "team": "BNK FEARX",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
    "player": "Rather",
    "team": "BNK FEARX",
    "tri": "",
@@ -3957,6 +3999,15 @@
   {
    "league": "LCK",
    "player": "Lira",
+   "team": "BNK FEARX",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Key",
    "team": "BNK FEARX",
    "tri": "",
    "role": "",
