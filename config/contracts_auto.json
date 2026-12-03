@@ -1,5 +1,5 @@
 {
- "fetched": 1796161856.1682541,
+ "fetched": 1796266606.2215455,
  "players": {
   "Cube": {
    "contract": "2027-11-16",
@@ -636,6 +636,16 @@
    "team": "BNK FEARX",
    "league": "LCK"
   },
+  "Kiaya": {
+   "contract": "2028-11-21",
+   "team": "GAM Esports",
+   "league": "LCP"
+  },
+  "Artemis": {
+   "contract": "2027-11-16",
+   "team": "GAM Esports",
+   "league": "LCP"
+  },
   "Taki": {
    "contract": "2027-11-16",
    "team": "GAM Esports",
@@ -652,12 +662,12 @@
    "league": "LCP"
   },
   "Kratos": {
-   "contract": "2027-11-15",
+   "contract": "2028-11-21",
    "team": "MGN Vikings Esports",
    "league": "LCP"
   },
   "Chika": {
-   "contract": "2027-11-15",
+   "contract": "2028-11-21",
    "team": "MGN Vikings Esports",
    "league": "LCP"
   },
@@ -2121,18 +2131,33 @@
    "team": "DIA Ozarox Esports",
    "league": "LEC"
   },
+  "Frog": {
+   "contract": "2028-11-20",
+   "team": "Cloud9",
+   "league": "LCS"
+  },
   "Blaber": {
    "contract": "2028-11-20",
    "team": "Cloud9",
    "league": "LCS"
   },
   "Loki": {
-   "contract": "2027-11-15",
+   "contract": "2029-11-19",
    "team": "Cloud9",
    "league": "LCS"
   },
   "Vulcan": {
    "contract": "2029-11-15",
+   "team": "Cloud9",
+   "league": "LCS"
+  },
+  "Yeon": {
+   "contract": "2028-11-20",
+   "team": "Cloud9",
+   "league": "LCS"
+  },
+  "CoreJJ": {
+   "contract": "2027-11-15",
    "team": "Cloud9",
    "league": "LCS"
   },
@@ -2191,6 +2216,11 @@
    "team": "LYON",
    "league": "LCS"
   },
+  "Saint": {
+   "contract": "2027-11-15",
+   "team": "LYON",
+   "league": "LCS"
+  },
   "Isles": {
    "contract": "2027-11-15",
    "team": "LYON",
@@ -2226,6 +2256,31 @@
    "team": "Sentinels",
    "league": "LCS"
   },
+  "Clear": {
+   "contract": "2028-11-20",
+   "team": "Shopify Rebellion",
+   "league": "LCS"
+  },
+  "Quad": {
+   "contract": "2028-11-20",
+   "team": "Shopify Rebellion",
+   "league": "LCS"
+  },
+  "Massu": {
+   "contract": "2028-11-20",
+   "team": "Shopify Rebellion",
+   "league": "LCS"
+  },
+  "Reapered": {
+   "contract": "Day After Worlds 2027",
+   "team": "Shopify Rebellion",
+   "league": "LCS"
+  },
+  "Dayos": {
+   "contract": "Day After Worlds 2027",
+   "team": "Shopify Rebellion",
+   "league": "LCS"
+  },
   "Morgan": {
    "contract": "2028-11-20",
    "team": "Team Liquid",
@@ -2238,6 +2293,21 @@
   },
   "Quid": {
    "contract": "2027-11-15",
+   "team": "Team Liquid",
+   "league": "LCS"
+  },
+  "Ackerman": {
+   "contract": "2028-11-20",
+   "team": "Team Liquid",
+   "league": "LCS"
+  },
+  "Spawn": {
+   "contract": "Day After Worlds 2027",
+   "team": "Team Liquid",
+   "league": "LCS"
+  },
+  "Spookz": {
+   "contract": "Day After Worlds 2028",
    "team": "Team Liquid",
    "league": "LCS"
   },
@@ -2388,11 +2458,6 @@
   },
   "Duduhh": {
    "contract": "2027-11-15",
-   "team": "LOS",
-   "league": "LCS"
-  },
-  "Ackerman": {
-   "contract": "2026-11-16",
    "team": "LOS",
    "league": "LCS"
   },
@@ -4016,6 +4081,24 @@
   },
   {
    "league": "LCP",
+   "player": "Kiaya",
+   "team": "GAM Esports",
+   "tri": "",
+   "role": "Top",
+   "raw_end": "November 21, 2028",
+   "contract": "2028-11-21"
+  },
+  {
+   "league": "LCP",
+   "player": "Artemis",
+   "team": "GAM Esports",
+   "tri": "",
+   "role": "Bot",
+   "raw_end": "November 16, 2027",
+   "contract": "2027-11-16"
+  },
+  {
+   "league": "LCP",
    "player": "Taki",
    "team": "GAM Esports",
    "tri": "",
@@ -4056,8 +4139,8 @@
    "team": "MGN Vikings Esports",
    "tri": "",
    "role": "Top",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
+   "raw_end": "November 21, 2028",
+   "contract": "2028-11-21"
   },
   {
    "league": "LCP",
@@ -4065,8 +4148,8 @@
    "team": "MGN Vikings Esports",
    "tri": "",
    "role": "Mid",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
+   "raw_end": "November 21, 2028",
+   "contract": "2028-11-21"
   },
   {
    "league": "LCP",
@@ -8255,6 +8338,15 @@
   },
   {
    "league": "LCS",
+   "player": "Frog",
+   "team": "Cloud9",
+   "tri": "",
+   "role": "Top",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
    "player": "Blaber",
    "team": "Cloud9",
    "tri": "",
@@ -8268,8 +8360,8 @@
    "team": "Cloud9",
    "tri": "",
    "role": "Mid",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
+   "raw_end": "November 19, 2029",
+   "contract": "2029-11-19"
   },
   {
    "league": "LCS",
@@ -8279,6 +8371,24 @@
    "role": "Support",
    "raw_end": "November 15, 2029",
    "contract": "2029-11-15"
+  },
+  {
+   "league": "LCS",
+   "player": "Yeon",
+   "team": "Cloud9",
+   "tri": "",
+   "role": "Bot",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
+   "player": "CoreJJ",
+   "team": "Cloud9",
+   "tri": "",
+   "role": "Support",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
   },
   {
    "league": "LCS",
@@ -8381,6 +8491,15 @@
   },
   {
    "league": "LCS",
+   "player": "Saint",
+   "team": "LYON",
+   "tri": "",
+   "role": "Mid",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCS",
    "player": "Isles",
    "team": "LYON",
    "tri": "",
@@ -8444,6 +8563,69 @@
   },
   {
    "league": "LCS",
+   "player": "Clear",
+   "team": "Shopify Rebellion",
+   "tri": "",
+   "role": "Top",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
+   "player": "Gryffinn",
+   "team": "Shopify Rebellion",
+   "tri": "",
+   "role": "Jungle",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
+   "player": "Quad",
+   "team": "Shopify Rebellion",
+   "tri": "",
+   "role": "Mid",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
+   "player": "Massu",
+   "team": "Shopify Rebellion",
+   "tri": "",
+   "role": "Bot",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
+   "player": "Vulcan",
+   "team": "Shopify Rebellion",
+   "tri": "",
+   "role": "Support",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
+   "player": "Reapered",
+   "team": "Shopify Rebellion",
+   "tri": "",
+   "role": "LCS Head Coach",
+   "raw_end": "Day After Worlds 2027",
+   "contract": "Day After Worlds 2027"
+  },
+  {
+   "league": "LCS",
+   "player": "Dayos",
+   "team": "Shopify Rebellion",
+   "tri": "",
+   "role": "LCS Strategic Coach",
+   "raw_end": "Day After Worlds 2027",
+   "contract": "Day After Worlds 2027"
+  },
+  {
+   "league": "LCS",
    "player": "Morgan",
    "team": "Team Liquid",
    "tri": "",
@@ -8468,6 +8650,42 @@
    "role": "Mid",
    "raw_end": "November 15, 2027",
    "contract": "2027-11-15"
+  },
+  {
+   "league": "LCS",
+   "player": "FBI",
+   "team": "Team Liquid",
+   "tri": "",
+   "role": "Bot",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCS",
+   "player": "Ackerman",
+   "team": "Team Liquid",
+   "tri": "",
+   "role": "Support",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
+   "player": "Spawn",
+   "team": "Team Liquid",
+   "tri": "",
+   "role": "LCS Head Coach",
+   "raw_end": "Day After Worlds 2027",
+   "contract": "Day After Worlds 2027"
+  },
+  {
+   "league": "LCS",
+   "player": "Spookz",
+   "team": "Team Liquid",
+   "tri": "",
+   "role": "LCS Strategic Coach",
+   "raw_end": "Day After Worlds 2028",
+   "contract": "Day After Worlds 2028"
   },
   {
    "league": "LCS",
