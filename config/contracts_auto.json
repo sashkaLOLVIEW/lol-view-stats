@@ -1,5 +1,5 @@
 {
- "fetched": 1796266606.2215455,
+ "fetched": 1796359359.5897717,
  "players": {
   "Cube": {
    "contract": "2027-11-16",
@@ -2146,18 +2146,13 @@
    "team": "Cloud9",
    "league": "LCS"
   },
-  "Vulcan": {
-   "contract": "2029-11-15",
-   "team": "Cloud9",
-   "league": "LCS"
-  },
   "Yeon": {
-   "contract": "2028-11-20",
+   "contract": "2027-11-15",
    "team": "Cloud9",
    "league": "LCS"
   },
   "CoreJJ": {
-   "contract": "2027-11-15",
+   "contract": "2028-11-20",
    "team": "Cloud9",
    "league": "LCS"
   },
@@ -2169,6 +2164,11 @@
   "Arrow": {
    "contract": "Day After Worlds 2028",
    "team": "Cloud9",
+   "league": "LCS"
+  },
+  "Mash": {
+   "contract": "Day After Worlds 2029",
+   "team": "Cloud",
    "league": "LCS"
   },
   "YamatoCannon": {
@@ -2212,11 +2212,6 @@
    "league": "LCS"
   },
   "Inspired": {
-   "contract": "2027-11-15",
-   "team": "LYON",
-   "league": "LCS"
-  },
-  "Saint": {
    "contract": "2027-11-15",
    "team": "LYON",
    "league": "LCS"
@@ -2267,6 +2262,11 @@
    "league": "LCS"
   },
   "Massu": {
+   "contract": "2028-11-20",
+   "team": "Shopify Rebellion",
+   "league": "LCS"
+  },
+  "Vulcan": {
    "contract": "2028-11-20",
    "team": "Shopify Rebellion",
    "league": "LCS"
@@ -8365,21 +8365,12 @@
   },
   {
    "league": "LCS",
-   "player": "Vulcan",
-   "team": "Cloud9",
-   "tri": "",
-   "role": "Support",
-   "raw_end": "November 15, 2029",
-   "contract": "2029-11-15"
-  },
-  {
-   "league": "LCS",
    "player": "Yeon",
    "team": "Cloud9",
    "tri": "",
    "role": "Bot",
-   "raw_end": "November 20, 2028",
-   "contract": "2028-11-20"
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
   },
   {
    "league": "LCS",
@@ -8387,8 +8378,8 @@
    "team": "Cloud9",
    "tri": "",
    "role": "Support",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
   },
   {
    "league": "LCS",
@@ -8407,6 +8398,15 @@
    "role": "LCS Strategic Coach",
    "raw_end": "Day After Worlds 2028",
    "contract": "Day After Worlds 2028"
+  },
+  {
+   "league": "LCS",
+   "player": "Mash",
+   "team": "Cloud",
+   "tri": "",
+   "role": "LCS Strategic Coach",
+   "raw_end": "Day After Worlds 2029",
+   "contract": "Day After Worlds 2029"
   },
   {
    "league": "LCS",
@@ -8486,15 +8486,6 @@
    "team": "LYON",
    "tri": "",
    "role": "Jungle",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
-  },
-  {
-   "league": "LCS",
-   "player": "Saint",
-   "team": "LYON",
-   "tri": "",
-   "role": "Mid",
    "raw_end": "November 15, 2027",
    "contract": "2027-11-15"
   },
