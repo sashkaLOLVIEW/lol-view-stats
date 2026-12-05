@@ -1,5 +1,5 @@
 {
- "fetched": 1796359359.5897717,
+ "fetched": 1796473804.297579,
  "players": {
   "Cube": {
    "contract": "2027-11-16",
@@ -2178,17 +2178,17 @@
   },
   "Denathor": {
    "contract": "2028-11-20",
-   "team": "Dignitas",
+   "team": "OpTic",
    "league": "LCS"
   },
   "FBI": {
    "contract": "2027-11-15",
-   "team": "Dignitas",
+   "team": "OpTic",
    "league": "LCS"
   },
   "Swiffer": {
    "contract": "Day After Worlds 2027",
-   "team": "Dignitas",
+   "team": "OpTic",
    "league": "LCS"
   },
   "Gryffinn": {
@@ -2216,6 +2216,11 @@
    "team": "LYON",
    "league": "LCS"
   },
+  "Saint": {
+   "contract": "2027-11-15",
+   "team": "LYON",
+   "league": "LCS"
+  },
   "Isles": {
    "contract": "2027-11-15",
    "team": "LYON",
@@ -2224,6 +2229,11 @@
   "Castle": {
    "contract": "2027-11-16",
    "team": "LYON",
+   "league": "LCS"
+  },
+  "Horder": {
+   "contract": "2028-11-20",
+   "team": "Sentinels",
    "league": "LCS"
   },
   "Hambak": {
@@ -8420,7 +8430,7 @@
   {
    "league": "LCS",
    "player": "Denathor",
-   "team": "Dignitas",
+   "team": "OpTic",
    "tri": "",
    "role": "Top",
    "raw_end": "November 20, 2028",
@@ -8429,7 +8439,7 @@
   {
    "league": "LCS",
    "player": "FBI",
-   "team": "Dignitas",
+   "team": "OpTic",
    "tri": "",
    "role": "Bot",
    "raw_end": "November 15, 2027",
@@ -8438,7 +8448,7 @@
   {
    "league": "LCS",
    "player": "Swiffer",
-   "team": "Dignitas",
+   "team": "OpTic",
    "tri": "",
    "role": "LCS Head Coach",
    "raw_end": "Day After Worlds 2027",
@@ -8491,6 +8501,15 @@
   },
   {
    "league": "LCS",
+   "player": "Saint",
+   "team": "LYON",
+   "tri": "",
+   "role": "Mid",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCS",
    "player": "Isles",
    "team": "LYON",
    "tri": "",
@@ -8506,6 +8525,15 @@
    "role": "Top",
    "raw_end": "November 16, 2027",
    "contract": "2027-11-16"
+  },
+  {
+   "league": "LCS",
+   "player": "Horder",
+   "team": "Sentinels",
+   "tri": "",
+   "role": "Top",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
   },
   {
    "league": "LCS",
