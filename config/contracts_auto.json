@@ -1,5 +1,5 @@
 {
- "fetched": 1796559910.2665784,
+ "fetched": 1796652043.6727052,
  "players": {
   "Cube": {
    "contract": "2027-11-16",
@@ -361,6 +361,16 @@
    "team": "Anyone's Legend",
    "league": "LPL"
   },
+  "Kiin": {
+   "contract": "2027-11-15",
+   "team": "Hanwha Life Esports",
+   "league": "LCK"
+  },
+  "Canyon": {
+   "contract": "2027-11-15",
+   "team": "Hanwha Life Esports",
+   "league": "LCK"
+  },
   "Zeka": {
    "contract": "2027-11-15",
    "team": "Hanwha Life Esports",
@@ -368,6 +378,51 @@
   },
   "Gumayusi": {
    "contract": "2027-11-15",
+   "team": "Hanwha Life Esports",
+   "league": "LCK"
+  },
+  "Career": {
+   "contract": "2027-11-15",
+   "team": "Hanwha Life Esports",
+   "league": "LCK"
+  },
+  "Panther": {
+   "contract": "2027-11-15",
+   "team": "Hanwha Life Esports",
+   "league": "LCK"
+  },
+  "Jackal": {
+   "contract": "2027-11-15",
+   "team": "Hanwha Life Esports",
+   "league": "LCK"
+  },
+  "Heru": {
+   "contract": "2027-11-15",
+   "team": "Hanwha Life Esports",
+   "league": "LCK"
+  },
+  "Pyeonsik": {
+   "contract": "2027-11-15",
+   "team": "Hanwha Life Esports",
+   "league": "LCK"
+  },
+  "Way": {
+   "contract": "2027-11-15",
+   "team": "Hanwha Life Esports",
+   "league": "LCK"
+  },
+  "Hailstone": {
+   "contract": "2027-11-15",
+   "team": "Hanwha Life Esports",
+   "league": "LCK"
+  },
+  "Life": {
+   "contract": "2027-11-15",
+   "team": "Hanwha Life Esports",
+   "league": "LCK"
+  },
+  "Sonstar": {
+   "contract": "2028-11-20",
    "team": "Hanwha Life Esports",
    "league": "LCK"
   },
@@ -379,11 +434,6 @@
   "Sensation": {
    "contract": "2027-11-15",
    "team": "Hanwha Life Esports",
-   "league": "LCK"
-  },
-  "Siwoo": {
-   "contract": "2027-11-15",
-   "team": "Dplus Kia",
    "league": "LCK"
   },
   "Jaehyuk": {
@@ -406,12 +456,22 @@
    "team": "kt Rolster",
    "league": "LCK"
   },
-  "Cuzz": {
+  "Raptor": {
    "contract": "2027-11-15",
    "team": "kt Rolster",
    "league": "LCK"
   },
   "Bdd": {
+   "contract": "2028-11-20",
+   "team": "kt Rolster",
+   "league": "LCK"
+  },
+  "Taeyoon": {
+   "contract": "2027-11-15",
+   "team": "kt Rolster",
+   "league": "LCK"
+  },
+  "Kelin": {
    "contract": "2028-11-20",
    "team": "kt Rolster",
    "league": "LCK"
@@ -441,6 +501,16 @@
    "team": "kt Rolster",
    "league": "LCK"
   },
+  "Zzus": {
+   "contract": "2027-11-15",
+   "team": "kt Rolster",
+   "league": "LCK"
+  },
+  "Zero": {
+   "contract": "2027-11-15",
+   "team": "kt Rolster",
+   "league": "LCK"
+  },
   "Casting": {
    "contract": "2028-11-20",
    "team": "HANJIN BRION",
@@ -456,12 +526,42 @@
    "team": "HANJIN BRION",
    "league": "LCK"
   },
+  "SeTab": {
+   "contract": "2027-11-15",
+   "team": "HANJIN BRION",
+   "league": "LCK"
+  },
   "Teddy": {
    "contract": "2027-11-15",
    "team": "HANJIN BRION",
    "league": "LCK"
   },
   "Namgung": {
+   "contract": "2027-11-15",
+   "team": "HANJIN BRION",
+   "league": "LCK"
+  },
+  "nonnein": {
+   "contract": "2028-11-20",
+   "team": "HANJIN BRION",
+   "league": "LCK"
+  },
+  "IDEA": {
+   "contract": "2028-11-20",
+   "team": "HANJIN BRION",
+   "league": "LCK"
+  },
+  "Garden": {
+   "contract": "2027-11-15",
+   "team": "HANJIN BRION",
+   "league": "LCK"
+  },
+  "OddEye": {
+   "contract": "2027-11-15",
+   "team": "HANJIN BRION",
+   "league": "LCK"
+  },
+  "PlanB": {
    "contract": "2027-11-15",
    "team": "HANJIN BRION",
    "league": "LCK"
@@ -482,6 +582,11 @@
    "league": "LCK"
   },
   "Ssumday": {
+   "contract": "2027-11-15",
+   "team": "HANJIN BRION",
+   "league": "LCK"
+  },
+  "Wish": {
    "contract": "2027-11-15",
    "team": "HANJIN BRION",
    "league": "LCK"
@@ -511,7 +616,32 @@
    "team": "T1",
    "league": "LCK"
   },
+  "Guardian": {
+   "contract": "2027-11-15",
+   "team": "T1",
+   "league": "LCK"
+  },
   "Painter": {
+   "contract": "2027-11-15",
+   "team": "T1",
+   "league": "LCK"
+  },
+  "Crow": {
+   "contract": "2027-11-15",
+   "team": "T1",
+   "league": "LCK"
+  },
+  "Eclipse": {
+   "contract": "2027-11-15",
+   "team": "T1",
+   "league": "LCK"
+  },
+  "Solbon": {
+   "contract": "2027-11-15",
+   "team": "T1",
+   "league": "LCK"
+  },
+  "Aether": {
    "contract": "2027-11-15",
    "team": "T1",
    "league": "LCK"
@@ -526,6 +656,31 @@
    "team": "T1",
    "league": "LCK"
   },
+  "Umti": {
+   "contract": "2027-11-15",
+   "team": "T1",
+   "league": "LCK"
+  },
+  "DooTi": {
+   "contract": "2027-11-15",
+   "team": "T1",
+   "league": "LCK"
+  },
+  "Nagne": {
+   "contract": "2027-11-15",
+   "team": "T1",
+   "league": "LCK"
+  },
+  "Siwoo": {
+   "contract": "2027-11-15",
+   "team": "Gen.G",
+   "league": "LCK"
+  },
+  "Sharvel": {
+   "contract": "2027-11-15",
+   "team": "Gen.G",
+   "league": "LCK"
+  },
   "Chovy": {
    "contract": "2027-11-15",
    "team": "Gen.G",
@@ -536,8 +691,23 @@
    "team": "Gen.G",
    "league": "LCK"
   },
+  "Cloud": {
+   "contract": "2027-11-15",
+   "team": "Gen.G",
+   "league": "LCK"
+  },
   "Ryu": {
    "contract": "2028-11-20",
+   "team": "Gen.G",
+   "league": "LCK"
+  },
+  "Duke": {
+   "contract": "2027-11-15",
+   "team": "Gen.G",
+   "league": "LCK"
+  },
+  "Nova": {
+   "contract": "2027-11-15",
    "team": "Gen.G",
    "league": "LCK"
   },
@@ -546,12 +716,47 @@
    "team": "DN SOOPers",
    "league": "LCK"
   },
+  "Cuzz": {
+   "contract": "2027-11-15",
+   "team": "DN SOOPers",
+   "league": "LCK"
+  },
+  "Ucal": {
+   "contract": "2027-11-15",
+   "team": "DN SOOPers",
+   "league": "LCK"
+  },
   "deokdam": {
    "contract": "2027-11-15",
    "team": "DN SOOPers",
    "league": "LCK"
   },
+  "Bluffing": {
+   "contract": "2028-11-20",
+   "team": "DN SOOPers",
+   "league": "LCK"
+  },
+  "Junu": {
+   "contract": "2027-11-15",
+   "team": "DN SOOPers",
+   "league": "LCK"
+  },
+  "Soft": {
+   "contract": "2027-11-15",
+   "team": "DN SOOPers",
+   "league": "LCK"
+  },
   "Flip": {
+   "contract": "2027-11-15",
+   "team": "DN SOOPers",
+   "league": "LCK"
+  },
+  "Jinbeom": {
+   "contract": "2027-11-15",
+   "team": "DN SOOPers",
+   "league": "LCK"
+  },
+  "Carim": {
    "contract": "2027-11-15",
    "team": "DN SOOPers",
    "league": "LCK"
@@ -571,6 +776,16 @@
    "team": "DN SOOPers",
    "league": "LCK"
   },
+  "Lucid": {
+   "contract": "2027-11-15",
+   "team": "KRX",
+   "league": "LCK"
+  },
+  "Scout": {
+   "contract": "2027-11-15",
+   "team": "KRX",
+   "league": "LCK"
+  },
   "AKaJe": {
    "contract": "2028-11-20",
    "team": "KRX",
@@ -581,12 +796,67 @@
    "team": "KRX",
    "league": "LCK"
   },
+  "Helper": {
+   "contract": "2027-11-15",
+   "team": "KRX",
+   "league": "LCK"
+  },
+  "Fury": {
+   "contract": "2027-11-15",
+   "team": "KRX",
+   "league": "LCK"
+  },
+  "Kingen": {
+   "contract": "2028-11-20",
+   "team": "NS REDFORCE",
+   "league": "LCK"
+  },
+  "Pyosik": {
+   "contract": "2027-11-15",
+   "team": "NS REDFORCE",
+   "league": "LCK"
+  },
+  "Calix": {
+   "contract": "2028-11-20",
+   "team": "NS REDFORCE",
+   "league": "LCK"
+  },
+  "Deft": {
+   "contract": "2027-11-15",
+   "team": "NS REDFORCE",
+   "league": "LCK"
+  },
+  "Andil": {
+   "contract": "2027-11-15",
+   "team": "NS REDFORCE",
+   "league": "LCK"
+  },
   "Janus": {
    "contract": "2027-11-15",
    "team": "NS REDFORCE",
    "league": "LCK"
   },
   "MihawK": {
+   "contract": "2027-11-15",
+   "team": "NS REDFORCE",
+   "league": "LCK"
+  },
+  "bonO": {
+   "contract": "2028-11-20",
+   "team": "NS REDFORCE",
+   "league": "LCK"
+  },
+  "Kemish": {
+   "contract": "2027-11-15",
+   "team": "NS REDFORCE",
+   "league": "LCK"
+  },
+  "Lucy": {
+   "contract": "2027-11-15",
+   "team": "NS REDFORCE",
+   "league": "LCK"
+  },
+  "Pollu": {
    "contract": "2027-11-15",
    "team": "NS REDFORCE",
    "league": "LCK"
@@ -601,7 +871,32 @@
    "team": "NS REDFORCE",
    "league": "LCK"
   },
+  "Lyn": {
+   "contract": "2027-11-15",
+   "team": "NS REDFORCE",
+   "league": "LCK"
+  },
+  "Thanatos": {
+   "contract": "2028-11-20",
+   "team": "BNK FEARX",
+   "league": "LCK"
+  },
+  "Vincenzo": {
+   "contract": "2028-11-20",
+   "team": "BNK FEARX",
+   "league": "LCK"
+  },
   "VicLa": {
+   "contract": "2027-11-15",
+   "team": "BNK FEARX",
+   "league": "LCK"
+  },
+  "Noah": {
+   "contract": "2027-11-15",
+   "team": "BNK FEARX",
+   "league": "LCK"
+  },
+  "Quantum": {
    "contract": "2027-11-15",
    "team": "BNK FEARX",
    "league": "LCK"
@@ -612,6 +907,16 @@
    "league": "LCK"
   },
   "Grizzly": {
+   "contract": "2027-11-15",
+   "team": "BNK FEARX",
+   "league": "LCK"
+  },
+  "Ivory": {
+   "contract": "2027-11-15",
+   "team": "BNK FEARX",
+   "league": "LCK"
+  },
+  "Paduck": {
    "contract": "2027-11-15",
    "team": "BNK FEARX",
    "league": "LCK"
@@ -1106,7 +1411,22 @@
    "team": "G2 Esports",
    "league": "LEC"
   },
+  "BrokenBlade": {
+   "contract": "2027-11-15",
+   "team": "Movistar KOI",
+   "league": "LEC"
+  },
   "Elyoya": {
+   "contract": "2027-11-15",
+   "team": "Movistar KOI",
+   "league": "LEC"
+  },
+  "Jojopyun": {
+   "contract": "2027-11-15",
+   "team": "Movistar KOI",
+   "league": "LEC"
+  },
+  "Carzzy": {
    "contract": "2027-11-15",
    "team": "Movistar KOI",
    "league": "LEC"
@@ -1601,23 +1921,8 @@
    "team": "UCAM Esports Club",
    "league": "LEC"
   },
-  "Bluerzor": {
-   "contract": "2026-11-16",
-   "team": "UCAM Esports Club",
-   "league": "LEC"
-  },
-  "Escik": {
-   "contract": "2026-11-16",
-   "team": "UCAM Esports Club",
-   "league": "LEC"
-  },
   "ANDARIEL": {
    "contract": "2026-11-16",
-   "team": "UCAM Esports Club",
-   "league": "LEC"
-  },
-  "Passzi": {
-   "contract": "2026-11-22",
    "team": "UCAM Esports Club",
    "league": "LEC"
   },
@@ -1629,71 +1934,6 @@
   "Gaio": {
    "contract": "2026-11-16",
    "team": "UCAM Esports Club",
-   "league": "LEC"
-  },
-  "Bobsik": {
-   "contract": "2026-09-25",
-   "team": "Falke Esports",
-   "league": "LEC"
-  },
-  "Clicker": {
-   "contract": "2026-09-30",
-   "team": "Falke Esports",
-   "league": "LEC"
-  },
-  "Mentos": {
-   "contract": "2026-09-25",
-   "team": "Falke Esports",
-   "league": "LEC"
-  },
-  "Marcv1": {
-   "contract": "2026-09-30",
-   "team": "Falke Esports",
-   "league": "LEC"
-  },
-  "Deleted": {
-   "contract": "2026-09-30",
-   "team": "Falke Esports",
-   "league": "LEC"
-  },
-  "Murci": {
-   "contract": "2026-09-25",
-   "team": "Falke Esports",
-   "league": "LEC"
-  },
-  "Selenex": {
-   "contract": "2026-11-16",
-   "team": "Barça Esports",
-   "league": "LEC"
-  },
-  "Koldo": {
-   "contract": "2026-11-16",
-   "team": "Barça Esports",
-   "league": "LEC"
-  },
-  "Macaquinho": {
-   "contract": "2026-11-16",
-   "team": "Barça Esports",
-   "league": "LEC"
-  },
-  "Legolas": {
-   "contract": "2026-11-16",
-   "team": "Barça Esports",
-   "league": "LEC"
-  },
-  "Oscure": {
-   "contract": "2026-11-16",
-   "team": "Barça Esports",
-   "league": "LEC"
-  },
-  "Jandro": {
-   "contract": "2026-11-16",
-   "team": "Barça Esports",
-   "league": "LEC"
-  },
-  "Pauporter": {
-   "contract": "2026-11-16",
-   "team": "Barça Esports",
    "league": "LEC"
   },
   "Th3Antonio": {
@@ -1736,6 +1976,11 @@
    "team": "UB Alma Mater",
    "league": "LEC"
   },
+  "Pauporter": {
+   "contract": "2026-11-17",
+   "team": "UB Alma Mater",
+   "league": "LEC"
+  },
   "Adrianlaneitor": {
    "contract": "2026-11-17",
    "team": "UB Alma Mater",
@@ -1754,41 +1999,6 @@
   "Skiler99": {
    "contract": "2026-11-17",
    "team": "UB Alma Mater",
-   "league": "LEC"
-  },
-  "Papiteero": {
-   "contract": "2026-09-30",
-   "team": "Heretics Academy",
-   "league": "LEC"
-  },
-  "Lurox": {
-   "contract": "2026-11-16",
-   "team": "Heretics Academy",
-   "league": "LEC"
-  },
-  "Mercy9": {
-   "contract": "2026-11-16",
-   "team": "Heretics Academy",
-   "league": "LEC"
-  },
-  "Lure": {
-   "contract": "2027-11-15",
-   "team": "Heretics Academy",
-   "league": "LEC"
-  },
-  "Batuuu": {
-   "contract": "2027-11-15",
-   "team": "Heretics Academy",
-   "league": "LEC"
-  },
-  "Kamikaze": {
-   "contract": "2026-11-16",
-   "team": "Heretics Academy",
-   "league": "LEC"
-  },
-  "Dan": {
-   "contract": "2026-11-16",
-   "team": "Heretics Academy",
    "league": "LEC"
   },
   "NIQKL": {
@@ -3587,6 +3797,24 @@
   },
   {
    "league": "LCK",
+   "player": "Kiin",
+   "team": "Hanwha Life Esports",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Canyon",
+   "team": "Hanwha Life Esports",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
    "player": "Zeka",
    "team": "Hanwha Life Esports",
    "tri": "",
@@ -3605,6 +3833,87 @@
   },
   {
    "league": "LCK",
+   "player": "Career",
+   "team": "Hanwha Life Esports",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Panther",
+   "team": "Hanwha Life Esports",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Jackal",
+   "team": "Hanwha Life Esports",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Heru",
+   "team": "Hanwha Life Esports",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Pyeonsik",
+   "team": "Hanwha Life Esports",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Way",
+   "team": "Hanwha Life Esports",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Hailstone",
+   "team": "Hanwha Life Esports",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Life",
+   "team": "Hanwha Life Esports",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Sonstar",
+   "team": "Hanwha Life Esports",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCK",
    "player": "Mowgli",
    "team": "Hanwha Life Esports",
    "tri": "",
@@ -3616,15 +3925,6 @@
    "league": "LCK",
    "player": "Sensation",
    "team": "Hanwha Life Esports",
-   "tri": "",
-   "role": "",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
-  },
-  {
-   "league": "LCK",
-   "player": "Siwoo",
-   "team": "Dplus Kia",
    "tri": "",
    "role": "",
    "raw_end": "November 15, 2027",
@@ -3668,7 +3968,7 @@
   },
   {
    "league": "LCK",
-   "player": "Cuzz",
+   "player": "Raptor",
    "team": "kt Rolster",
    "tri": "",
    "role": "",
@@ -3678,6 +3978,24 @@
   {
    "league": "LCK",
    "player": "Bdd",
+   "team": "kt Rolster",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCK",
+   "player": "Taeyoon",
+   "team": "kt Rolster",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Kelin",
    "team": "kt Rolster",
    "tri": "",
    "role": "",
@@ -3731,6 +4049,24 @@
   },
   {
    "league": "LCK",
+   "player": "Zzus",
+   "team": "kt Rolster",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Zero",
+   "team": "kt Rolster",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
    "player": "Casting",
    "team": "HANJIN BRION",
    "tri": "",
@@ -3758,6 +4094,15 @@
   },
   {
    "league": "LCK",
+   "player": "SeTab",
+   "team": "HANJIN BRION",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
    "player": "Teddy",
    "team": "HANJIN BRION",
    "tri": "",
@@ -3768,6 +4113,51 @@
   {
    "league": "LCK",
    "player": "Namgung",
+   "team": "HANJIN BRION",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "nonnein",
+   "team": "HANJIN BRION",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCK",
+   "player": "IDEA",
+   "team": "HANJIN BRION",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCK",
+   "player": "Garden",
+   "team": "HANJIN BRION",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "OddEye",
+   "team": "HANJIN BRION",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "PlanB",
    "team": "HANJIN BRION",
    "tri": "",
    "role": "",
@@ -3804,6 +4194,15 @@
   {
    "league": "LCK",
    "player": "Ssumday",
+   "team": "HANJIN BRION",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Wish",
    "team": "HANJIN BRION",
    "tri": "",
    "role": "",
@@ -3857,7 +4256,52 @@
   },
   {
    "league": "LCK",
+   "player": "Guardian",
+   "team": "T1",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
    "player": "Painter",
+   "team": "T1",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Crow",
+   "team": "T1",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Eclipse",
+   "team": "T1",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Solbon",
+   "team": "T1",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Aether",
    "team": "T1",
    "tri": "",
    "role": "",
@@ -3884,6 +4328,51 @@
   },
   {
    "league": "LCK",
+   "player": "Umti",
+   "team": "T1",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "DooTi",
+   "team": "T1",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Nagne",
+   "team": "T1",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Siwoo",
+   "team": "Gen.G",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Sharvel",
+   "team": "Gen.G",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
    "player": "Chovy",
    "team": "Gen.G",
    "tri": "",
@@ -3902,12 +4391,39 @@
   },
   {
    "league": "LCK",
+   "player": "Cloud",
+   "team": "Gen.G",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
    "player": "Ryu",
    "team": "Gen.G",
    "tri": "",
    "role": "",
    "raw_end": "November 20, 2028",
    "contract": "2028-11-20"
+  },
+  {
+   "league": "LCK",
+   "player": "Duke",
+   "team": "Gen.G",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Nova",
+   "team": "Gen.G",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
   },
   {
    "league": "LCK",
@@ -3920,6 +4436,24 @@
   },
   {
    "league": "LCK",
+   "player": "Cuzz",
+   "team": "DN SOOPers",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Ucal",
+   "team": "DN SOOPers",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
    "player": "deokdam",
    "team": "DN SOOPers",
    "tri": "",
@@ -3929,7 +4463,52 @@
   },
   {
    "league": "LCK",
+   "player": "Bluffing",
+   "team": "DN SOOPers",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCK",
+   "player": "Junu",
+   "team": "DN SOOPers",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Soft",
+   "team": "DN SOOPers",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
    "player": "Flip",
+   "team": "DN SOOPers",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Jinbeom",
+   "team": "DN SOOPers",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Carim",
    "team": "DN SOOPers",
    "tri": "",
    "role": "",
@@ -3974,6 +4553,33 @@
   },
   {
    "league": "LCK",
+   "player": "Lucid",
+   "team": "KRX",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Scout",
+   "team": "KRX",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Viper",
+   "team": "KRX",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
    "player": "AKaJe",
    "team": "KRX",
    "tri": "",
@@ -3992,6 +4598,69 @@
   },
   {
    "league": "LCK",
+   "player": "Helper",
+   "team": "KRX",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Fury",
+   "team": "KRX",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Kingen",
+   "team": "NS REDFORCE",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCK",
+   "player": "Pyosik",
+   "team": "NS REDFORCE",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Calix",
+   "team": "NS REDFORCE",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCK",
+   "player": "Deft",
+   "team": "NS REDFORCE",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Andil",
+   "team": "NS REDFORCE",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
    "player": "Janus",
    "team": "NS REDFORCE",
    "tri": "",
@@ -4002,6 +4671,42 @@
   {
    "league": "LCK",
    "player": "MihawK",
+   "team": "NS REDFORCE",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "bonO",
+   "team": "NS REDFORCE",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCK",
+   "player": "Kemish",
+   "team": "NS REDFORCE",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Lucy",
+   "team": "NS REDFORCE",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Pollu",
    "team": "NS REDFORCE",
    "tri": "",
    "role": "",
@@ -4028,7 +4733,52 @@
   },
   {
    "league": "LCK",
+   "player": "Lyn",
+   "team": "NS REDFORCE",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Thanatos",
+   "team": "BNK FEARX",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCK",
+   "player": "Vincenzo",
+   "team": "BNK FEARX",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCK",
    "player": "VicLa",
+   "team": "BNK FEARX",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Noah",
+   "team": "BNK FEARX",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Quantum",
    "team": "BNK FEARX",
    "tri": "",
    "role": "",
@@ -4047,6 +4797,24 @@
   {
    "league": "LCK",
    "player": "Grizzly",
+   "team": "BNK FEARX",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Ivory",
+   "team": "BNK FEARX",
+   "tri": "",
+   "role": "",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCK",
+   "player": "Paduck",
    "team": "BNK FEARX",
    "tri": "",
    "role": "",
@@ -6458,10 +7226,37 @@
   },
   {
    "league": "LEC",
+   "player": "BrokenBlade",
+   "team": "Movistar KOI",
+   "tri": "MKOI",
+   "role": "TOP",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
    "player": "Elyoya",
    "team": "Movistar KOI",
    "tri": "",
    "role": "Jungle",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Jojopyun",
+   "team": "Movistar KOI",
+   "tri": "",
+   "role": "MID",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Carzzy",
+   "team": "Movistar KOI",
+   "tri": "",
+   "role": "ADC",
    "raw_end": "November 15, 2027",
    "contract": "2027-11-15"
   },
@@ -7358,39 +8153,12 @@
   },
   {
    "league": "LEC",
-   "player": "Bluerzor",
-   "team": "UCAM Esports Club",
-   "tri": "",
-   "role": "Jungle",
-   "raw_end": "November 16, 2026",
-   "contract": "2026-11-16"
-  },
-  {
-   "league": "LEC",
-   "player": "Escik",
-   "team": "UCAM Esports Club",
-   "tri": "",
-   "role": "Mid",
-   "raw_end": "November 16, 2026",
-   "contract": "2026-11-16"
-  },
-  {
-   "league": "LEC",
    "player": "ANDARIEL",
    "team": "UCAM Esports Club",
    "tri": "",
    "role": "Bot",
    "raw_end": "November 16, 2026",
    "contract": "2026-11-16"
-  },
-  {
-   "league": "LEC",
-   "player": "Passzi",
-   "team": "UCAM Esports Club",
-   "tri": "",
-   "role": "Support",
-   "raw_end": "November 22, 2026",
-   "contract": "2026-11-22"
   },
   {
    "league": "LEC",
@@ -7407,123 +8175,6 @@
    "team": "UCAM Esports Club",
    "tri": "",
    "role": "Coach",
-   "raw_end": "November 16, 2026",
-   "contract": "2026-11-16"
-  },
-  {
-   "league": "LEC",
-   "player": "Bobsik",
-   "team": "Falke Esports",
-   "tri": "FLK",
-   "role": "Top",
-   "raw_end": "September 25, 2026",
-   "contract": "2026-09-25"
-  },
-  {
-   "league": "LEC",
-   "player": "Clicker",
-   "team": "Falke Esports",
-   "tri": "",
-   "role": "Jungle",
-   "raw_end": "September 30, 2026",
-   "contract": "2026-09-30"
-  },
-  {
-   "league": "LEC",
-   "player": "Mentos",
-   "team": "Falke Esports",
-   "tri": "",
-   "role": "Mid",
-   "raw_end": "September 25, 2026",
-   "contract": "2026-09-25"
-  },
-  {
-   "league": "LEC",
-   "player": "Marcv1",
-   "team": "Falke Esports",
-   "tri": "",
-   "role": "Bot",
-   "raw_end": "September 30, 2026",
-   "contract": "2026-09-30"
-  },
-  {
-   "league": "LEC",
-   "player": "Deleted",
-   "team": "Falke Esports",
-   "tri": "",
-   "role": "Support",
-   "raw_end": "September 30, 2026",
-   "contract": "2026-09-30"
-  },
-  {
-   "league": "LEC",
-   "player": "Murci",
-   "team": "Falke Esports",
-   "tri": "",
-   "role": "Coach",
-   "raw_end": "September 25, 2026",
-   "contract": "2026-09-25"
-  },
-  {
-   "league": "LEC",
-   "player": "Selenex",
-   "team": "Barça Esports",
-   "tri": "BAR",
-   "role": "Top",
-   "raw_end": "November 16, 2026",
-   "contract": "2026-11-16"
-  },
-  {
-   "league": "LEC",
-   "player": "Koldo",
-   "team": "Barça Esports",
-   "tri": "",
-   "role": "Jungle",
-   "raw_end": "November 16, 2026",
-   "contract": "2026-11-16"
-  },
-  {
-   "league": "LEC",
-   "player": "Macaquinho",
-   "team": "Barça Esports",
-   "tri": "",
-   "role": "Mid",
-   "raw_end": "November 16, 2026",
-   "contract": "2026-11-16"
-  },
-  {
-   "league": "LEC",
-   "player": "Legolas",
-   "team": "Barça Esports",
-   "tri": "",
-   "role": "Bot",
-   "raw_end": "November 16, 2026",
-   "contract": "2026-11-16"
-  },
-  {
-   "league": "LEC",
-   "player": "Oscure",
-   "team": "Barça Esports",
-   "tri": "",
-   "role": "Support",
-   "raw_end": "November 16, 2026",
-   "contract": "2026-11-16"
-  },
-  {
-   "league": "LEC",
-   "player": "Jandro",
-   "team": "Barça Esports",
-   "tri": "",
-   "role": "Coach",
-   "raw_end": "November 16, 2026",
-   "contract": "2026-11-16"
-  },
-  {
-   "league": "LEC",
-   "player": "Pauporter",
-   "team": "Barça Esports",
-   "tri": "",
-   "role": "Sub",
    "raw_end": "November 16, 2026",
    "contract": "2026-11-16"
   },
@@ -7643,69 +8294,6 @@
    "role": "Sub",
    "raw_end": "November 17, 2026",
    "contract": "2026-11-17"
-  },
-  {
-   "league": "LEC",
-   "player": "Papiteero",
-   "team": "Heretics Academy",
-   "tri": "HRTS",
-   "role": "Top",
-   "raw_end": "September 30, 2026",
-   "contract": "2026-09-30"
-  },
-  {
-   "league": "LEC",
-   "player": "Lurox",
-   "team": "Heretics Academy",
-   "tri": "",
-   "role": "Jungle",
-   "raw_end": "November 16, 2026",
-   "contract": "2026-11-16"
-  },
-  {
-   "league": "LEC",
-   "player": "Mercy9",
-   "team": "Heretics Academy",
-   "tri": "",
-   "role": "Mid",
-   "raw_end": "November 16, 2026",
-   "contract": "2026-11-16"
-  },
-  {
-   "league": "LEC",
-   "player": "Lure",
-   "team": "Heretics Academy",
-   "tri": "",
-   "role": "Bot",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
-  },
-  {
-   "league": "LEC",
-   "player": "Batuuu",
-   "team": "Heretics Academy",
-   "tri": "",
-   "role": "Support",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
-  },
-  {
-   "league": "LEC",
-   "player": "Kamikaze",
-   "team": "Heretics Academy",
-   "tri": "",
-   "role": "Coach",
-   "raw_end": "November 16, 2026",
-   "contract": "2026-11-16"
-  },
-  {
-   "league": "LEC",
-   "player": "Dan",
-   "team": "Heretics Academy",
-   "tri": "",
-   "role": "Coach",
-   "raw_end": "November 16, 2026",
-   "contract": "2026-11-16"
   },
   {
    "league": "LEC",
