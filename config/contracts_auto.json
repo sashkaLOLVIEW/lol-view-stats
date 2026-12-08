@@ -1,5 +1,5 @@
 {
- "fetched": 1796652043.6727052,
+ "fetched": 1796741297.0253975,
  "players": {
   "Cube": {
    "contract": "2027-11-16",
@@ -2371,11 +2371,6 @@
    "team": "Cloud9",
    "league": "LCS"
   },
-  "Arrow": {
-   "contract": "Day After Worlds 2028",
-   "team": "Cloud9",
-   "league": "LCS"
-  },
   "Mash": {
    "contract": "Day After Worlds 2029",
    "team": "Cloud",
@@ -2384,21 +2379,6 @@
   "YamatoCannon": {
    "contract": "Day After Worlds 2029",
    "team": "Cloud9",
-   "league": "LCS"
-  },
-  "Denathor": {
-   "contract": "2028-11-20",
-   "team": "OpTic",
-   "league": "LCS"
-  },
-  "FBI": {
-   "contract": "2027-11-15",
-   "team": "OpTic",
-   "league": "LCS"
-  },
-  "Swiffer": {
-   "contract": "Day After Worlds 2027",
-   "team": "OpTic",
    "league": "LCS"
   },
   "Gryffinn": {
@@ -2512,6 +2492,11 @@
    "league": "LCS"
   },
   "Quid": {
+   "contract": "2027-11-15",
+   "team": "Team Liquid",
+   "league": "LCS"
+  },
+  "FBI": {
    "contract": "2027-11-15",
    "team": "Team Liquid",
    "league": "LCS"
@@ -8990,15 +8975,6 @@
   },
   {
    "league": "LCS",
-   "player": "Arrow",
-   "team": "Cloud9",
-   "tri": "",
-   "role": "LCS Strategic Coach",
-   "raw_end": "Day After Worlds 2028",
-   "contract": "Day After Worlds 2028"
-  },
-  {
-   "league": "LCS",
    "player": "Mash",
    "team": "Cloud",
    "tri": "",
@@ -9014,33 +8990,6 @@
    "role": "LCS Strategic Coach",
    "raw_end": "Day After Worlds 2029",
    "contract": "Day After Worlds 2029"
-  },
-  {
-   "league": "LCS",
-   "player": "Denathor",
-   "team": "OpTic",
-   "tri": "",
-   "role": "Top",
-   "raw_end": "November 20, 2028",
-   "contract": "2028-11-20"
-  },
-  {
-   "league": "LCS",
-   "player": "FBI",
-   "team": "OpTic",
-   "tri": "",
-   "role": "Bot",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
-  },
-  {
-   "league": "LCS",
-   "player": "Swiffer",
-   "team": "OpTic",
-   "tri": "",
-   "role": "LCS Head Coach",
-   "raw_end": "Day After Worlds 2027",
-   "contract": "Day After Worlds 2027"
   },
   {
    "league": "LCS",
