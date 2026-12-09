@@ -1,5 +1,5 @@
 {
- "fetched": 1796741297.0253975,
+ "fetched": 1796836360.718899,
  "players": {
   "Cube": {
    "contract": "2027-11-16",
@@ -2381,8 +2381,33 @@
    "team": "Cloud9",
    "league": "LCS"
   },
-  "Gryffinn": {
+  "Srtty": {
    "contract": "2027-11-15",
+   "team": "Disguised",
+   "league": "LCS"
+  },
+  "Contractz": {
+   "contract": "2027-11-15",
+   "team": "Disguised",
+   "league": "LCS"
+  },
+  "Phymini": {
+   "contract": "2027-11-15",
+   "team": "Disguised",
+   "league": "LCS"
+  },
+  "Mixtsure": {
+   "contract": "2027-11-15",
+   "team": "Disguised",
+   "league": "LCS"
+  },
+  "Razvan": {
+   "contract": "2027-11-15",
+   "team": "Disguised",
+   "league": "LCS"
+  },
+  "Tactical": {
+   "contract": "2028-11-20",
    "team": "FlyQuest",
    "league": "LCS"
   },
@@ -2451,7 +2476,17 @@
    "team": "Sentinels",
    "league": "LCS"
   },
+  "Emi": {
+   "contract": "Day After Worlds 2028",
+   "team": "Sentinels",
+   "league": "LCS"
+  },
   "Clear": {
+   "contract": "2028-11-20",
+   "team": "Shopify Rebellion",
+   "league": "LCS"
+  },
+  "Gryffinn": {
    "contract": "2028-11-20",
    "team": "Shopify Rebellion",
    "league": "LCS"
@@ -8993,12 +9028,75 @@
   },
   {
    "league": "LCS",
-   "player": "Gryffinn",
-   "team": "FlyQuest",
+   "player": "Srtty",
+   "team": "Disguised",
+   "tri": "",
+   "role": "Top",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCS",
+   "player": "Contractz",
+   "team": "Disguised",
    "tri": "",
    "role": "Jungle",
    "raw_end": "November 15, 2027",
    "contract": "2027-11-15"
+  },
+  {
+   "league": "LCS",
+   "player": "Phymini",
+   "team": "Disguised",
+   "tri": "",
+   "role": "Mid",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCS",
+   "player": "Yakkey",
+   "team": "Disguised",
+   "tri": "",
+   "role": "Bot",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCS",
+   "player": "Mixtsure",
+   "team": "Disguised",
+   "tri": "",
+   "role": "Support",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCS",
+   "player": "Razvan",
+   "team": "Disguised",
+   "tri": "",
+   "role": "LCS Head Coach",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCS",
+   "player": "Yukino",
+   "team": "FlyQuest",
+   "tri": "",
+   "role": "Jungle",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
+   "player": "Tactical",
+   "team": "FlyQuest",
+   "tri": "",
+   "role": "Bot",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
   },
   {
    "league": "LCS",
@@ -9114,6 +9212,15 @@
    "team": "Sentinels",
    "tri": "",
    "role": "LCS Head Coach",
+   "raw_end": "Day After Worlds 2028",
+   "contract": "Day After Worlds 2028"
+  },
+  {
+   "league": "LCS",
+   "player": "Emi",
+   "team": "Sentinels",
+   "tri": "",
+   "role": "LCS Strategic Coach",
    "raw_end": "Day After Worlds 2028",
    "contract": "Day After Worlds 2028"
   },
