@@ -1,5 +1,5 @@
 {
- "fetched": 1797019143.1727235,
+ "fetched": 1797101338.2089221,
  "players": {
   "Cube": {
    "contract": "2027-11-16",
@@ -2421,11 +2421,6 @@
    "team": "FlyQuest",
    "league": "LCS"
   },
-  "Dhokla": {
-   "contract": "2027-11-15",
-   "team": "LYON",
-   "league": "LCS"
-  },
   "Inspired": {
    "contract": "2027-11-15",
    "team": "LYON",
@@ -2436,14 +2431,39 @@
    "team": "LYON",
    "league": "LCS"
   },
-  "Isles": {
-   "contract": "2027-11-15",
-   "team": "LYON",
-   "league": "LCS"
-  },
   "Castle": {
    "contract": "2027-11-16",
    "team": "LYON",
+   "league": "LCS"
+  },
+  "Dhokla": {
+   "contract": "2028-11-20",
+   "team": "OG",
+   "league": "LCS"
+  },
+  "Kryra": {
+   "contract": "2028-11-20",
+   "team": "OG",
+   "league": "LCS"
+  },
+  "Toasty": {
+   "contract": "2028-11-20",
+   "team": "OG",
+   "league": "LCS"
+  },
+  "Zven": {
+   "contract": "2028-11-20",
+   "team": "OG",
+   "league": "LCS"
+  },
+  "Isles": {
+   "contract": "2028-11-20",
+   "team": "OG",
+   "league": "LCS"
+  },
+  "Damonte": {
+   "contract": "Day After Worlds 2028",
+   "team": "OG",
    "league": "LCS"
   },
   "Horder": {
@@ -9118,12 +9138,12 @@
   },
   {
    "league": "LCS",
-   "player": "Dhokla",
+   "player": "Naak Nako",
    "team": "LYON",
    "tri": "",
    "role": "Top",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
+   "raw_end": "November 19, 2029",
+   "contract": "2029-11-19"
   },
   {
    "league": "LCS",
@@ -9145,21 +9165,66 @@
   },
   {
    "league": "LCS",
-   "player": "Isles",
-   "team": "LYON",
-   "tri": "",
-   "role": "Support",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
-  },
-  {
-   "league": "LCS",
    "player": "Castle",
    "team": "LYON",
    "tri": "",
    "role": "Top",
    "raw_end": "November 16, 2027",
    "contract": "2027-11-16"
+  },
+  {
+   "league": "LCS",
+   "player": "Dhokla",
+   "team": "OG",
+   "tri": "",
+   "role": "Top",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
+   "player": "Kryra",
+   "team": "OG",
+   "tri": "",
+   "role": "Jungle",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
+   "player": "Toasty",
+   "team": "OG",
+   "tri": "",
+   "role": "Mid",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
+   "player": "Zven",
+   "team": "OG",
+   "tri": "",
+   "role": "Bot",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
+   "player": "Isles",
+   "team": "OG",
+   "tri": "",
+   "role": "Support",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
+   "player": "Damonte",
+   "team": "OG",
+   "tri": "",
+   "role": "LCS Head Coach",
+   "raw_end": "Day After Worlds 2028",
+   "contract": "Day After Worlds 2028"
   },
   {
    "league": "LCS",
