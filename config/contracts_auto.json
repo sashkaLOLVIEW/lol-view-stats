@@ -1,5 +1,5 @@
 {
- "fetched": 1797185780.5433073,
+ "fetched": 1797278057.3933363,
  "players": {
   "Cube": {
    "contract": "2027-11-16",
@@ -1386,6 +1386,11 @@
    "team": "Fnatic",
    "league": "LEC"
   },
+  "Rooster": {
+   "contract": "2028-11-20",
+   "team": "G2 Esports",
+   "league": "LEC"
+  },
   "Caps": {
    "contract": "2027-11-15",
    "team": "G2 Esports",
@@ -1396,17 +1401,27 @@
    "team": "G2 Esports",
    "league": "LEC"
   },
+  "Lyncas": {
+   "contract": "2028-11-20",
+   "team": "G2 Esports",
+   "league": "LEC"
+  },
   "Hans Sama": {
    "contract": "2028-11-20",
    "team": "G2 Esports",
    "league": "LEC"
   },
-  "Rodrigo": {
-   "contract": "Day After Worlds 2027",
+  "Mikyx": {
+   "contract": "2027-11-15",
    "team": "G2 Esports",
    "league": "LEC"
   },
-  "Perkz": {
+  "Pad": {
+   "contract": "Day after Worlds 2028",
+   "team": "G2 Esports",
+   "league": "LEC"
+  },
+  "Rodrigo": {
    "contract": "Day After Worlds 2027",
    "team": "G2 Esports",
    "league": "LEC"
@@ -7221,16 +7236,34 @@
   },
   {
    "league": "LEC",
+   "player": "Rooster",
+   "team": "G2 Esports",
+   "tri": "G2",
+   "role": "TOP",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LEC",
    "player": "Caps",
    "team": "G2 Esports",
    "tri": "",
-   "role": "Mid",
+   "role": "MID",
    "raw_end": "November 15, 2027",
    "contract": "2027-11-15"
   },
   {
    "league": "LEC",
    "player": "SkewMond",
+   "team": "G2 Esports",
+   "tri": "",
+   "role": "JUNGLE",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LEC",
+   "player": "Lyncas",
    "team": "G2 Esports",
    "tri": "",
    "role": "JUNGLE",
@@ -7248,19 +7281,28 @@
   },
   {
    "league": "LEC",
+   "player": "Mikyx",
+   "team": "G2 Esports",
+   "tri": "",
+   "role": "SUPPORT",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Pad",
+   "team": "G2 Esports",
+   "tri": "",
+   "role": "HEAD COACH",
+   "raw_end": "Day after Worlds 2028",
+   "contract": "Day after Worlds 2028"
+  },
+  {
+   "league": "LEC",
    "player": "Rodrigo",
    "team": "G2 Esports",
    "tri": "",
    "role": "ASSISTANT COACH",
-   "raw_end": "Day After Worlds 2027",
-   "contract": "Day After Worlds 2027"
-  },
-  {
-   "league": "LEC",
-   "player": "Perkz",
-   "team": "G2 Esports",
-   "tri": "",
-   "role": "HEAD COACH",
    "raw_end": "Day After Worlds 2027",
    "contract": "Day After Worlds 2027"
   },
@@ -7278,7 +7320,7 @@
    "player": "Elyoya",
    "team": "Movistar KOI",
    "tri": "",
-   "role": "Jungle",
+   "role": "JUNGLE",
    "raw_end": "November 15, 2027",
    "contract": "2027-11-15"
   },
@@ -7305,7 +7347,7 @@
    "player": "Alvaro",
    "team": "Movistar KOI",
    "tri": "",
-   "role": "Support",
+   "role": "SUPPORT",
    "raw_end": "November 16, 2027",
    "contract": "2027-11-16"
   },
