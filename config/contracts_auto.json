@@ -1,5 +1,5 @@
 {
- "fetched": 1797278057.3933363,
+ "fetched": 1797378070.962789,
  "players": {
   "Cube": {
    "contract": "2027-11-16",
@@ -1421,6 +1421,11 @@
    "team": "G2 Esports",
    "league": "LEC"
   },
+  "Mithy": {
+   "contract": "Day after Worlds 2028",
+   "team": "G2 Esports",
+   "league": "LEC"
+  },
   "Rodrigo": {
    "contract": "Day After Worlds 2027",
    "team": "G2 Esports",
@@ -2421,6 +2426,11 @@
    "team": "Disguised",
    "league": "LCS"
   },
+  "Zamudo": {
+   "contract": "2028-11-20",
+   "team": "FlyQuest",
+   "league": "LCS"
+  },
   "Tactical": {
    "contract": "2028-11-20",
    "team": "FlyQuest",
@@ -2437,6 +2447,16 @@
    "league": "LCS"
   },
   "Inspired": {
+   "contract": "2027-11-15",
+   "team": "LYON",
+   "league": "LCS"
+  },
+  "Berserker": {
+   "contract": "2027-11-15",
+   "team": "LYON",
+   "league": "LCS"
+  },
+  "Impact": {
    "contract": "2027-11-15",
    "team": "LYON",
    "league": "LCS"
@@ -7299,6 +7319,15 @@
   },
   {
    "league": "LEC",
+   "player": "Mithy",
+   "team": "G2 Esports",
+   "tri": "",
+   "role": "HEAD COACH",
+   "raw_end": "Day after Worlds 2028",
+   "contract": "Day after Worlds 2028"
+  },
+  {
+   "league": "LEC",
    "player": "Rodrigo",
    "team": "G2 Esports",
    "tri": "",
@@ -9144,6 +9173,15 @@
   },
   {
    "league": "LCS",
+   "player": "Zamudo",
+   "team": "FlyQuest",
+   "tri": "",
+   "role": "Top",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
    "player": "Yukino",
    "team": "FlyQuest",
    "tri": "",
@@ -9193,6 +9231,24 @@
    "team": "LYON",
    "tri": "",
    "role": "Jungle",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCS",
+   "player": "Berserker",
+   "team": "LYON",
+   "tri": "",
+   "role": "Bot",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCS",
+   "player": "Impact",
+   "team": "LYON",
+   "tri": "",
+   "role": "Support",
    "raw_end": "November 15, 2027",
    "contract": "2027-11-15"
   },
