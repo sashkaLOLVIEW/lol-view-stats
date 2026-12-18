@@ -1,5 +1,5 @@
 {
- "fetched": 1797502850.683361,
+ "fetched": 1797587867.8562636,
  "players": {
   "Cube": {
    "contract": "2027-11-16",
@@ -2387,7 +2387,7 @@
    "league": "LCS"
   },
   "IWDominate": {
-   "contract": "Day After Worlds 2028",
+   "contract": "Day After Worlds 2029",
    "team": "Cloud9",
    "league": "LCS"
   },
@@ -2422,7 +2422,7 @@
    "league": "LCS"
   },
   "Razvan": {
-   "contract": "2027-11-15",
+   "contract": "Day After Worlds 2027",
    "team": "Disguised",
    "league": "LCS"
   },
@@ -2451,6 +2451,11 @@
    "team": "LYON",
    "league": "LCS"
   },
+  "Saint": {
+   "contract": "2027-11-15",
+   "team": "LYON",
+   "league": "LCS"
+  },
   "Berserker": {
    "contract": "2027-11-15",
    "team": "LYON",
@@ -2461,13 +2466,18 @@
    "team": "LYON",
    "league": "LCS"
   },
-  "Saint": {
-   "contract": "2027-11-15",
+  "Castle": {
+   "contract": "2027-11-16",
    "team": "LYON",
    "league": "LCS"
   },
-  "Castle": {
-   "contract": "2027-11-16",
+  "ruuxi": {
+   "contract": "Day After Worlds 2027",
+   "team": "LYON",
+   "league": "LCS"
+  },
+  "Oddie": {
+   "contract": "Day After Worlds 2027",
    "team": "LYON",
    "league": "LCS"
   },
@@ -3022,11 +3032,6 @@
    "league": "LCS"
   },
   "Bwipo": {
-   "contract": "2026-11-16",
-   "team": "Estral Esports",
-   "league": "LCS"
-  },
-  "Oddie": {
    "contract": "2026-11-16",
    "team": "Estral Esports",
    "league": "LCS"
@@ -9096,8 +9101,8 @@
    "team": "Cloud9",
    "tri": "",
    "role": "LCS Head Coach",
-   "raw_end": "Day After Worlds 2028",
-   "contract": "Day After Worlds 2028"
+   "raw_end": "Day After Worlds 2029",
+   "contract": "Day After Worlds 2029"
   },
   {
    "league": "LCS",
@@ -9168,8 +9173,8 @@
    "team": "Disguised",
    "tri": "",
    "role": "LCS Head Coach",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
+   "raw_end": "Day After Worlds 2027",
+   "contract": "Day After Worlds 2027"
   },
   {
    "league": "LCS",
@@ -9188,6 +9193,15 @@
    "role": "Jungle",
    "raw_end": "November 20, 2028",
    "contract": "2028-11-20"
+  },
+  {
+   "league": "LCS",
+   "player": "Hwichan",
+   "team": "FlyQuest",
+   "tri": "",
+   "role": "Mid",
+   "raw_end": "November 19, 2029",
+   "contract": "2029-11-19"
   },
   {
    "league": "LCS",
@@ -9236,6 +9250,15 @@
   },
   {
    "league": "LCS",
+   "player": "Saint",
+   "team": "LYON",
+   "tri": "",
+   "role": "Mid",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LCS",
    "player": "Berserker",
    "team": "LYON",
    "tri": "",
@@ -9254,21 +9277,30 @@
   },
   {
    "league": "LCS",
-   "player": "Saint",
-   "team": "LYON",
-   "tri": "",
-   "role": "Mid",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
-  },
-  {
-   "league": "LCS",
    "player": "Castle",
    "team": "LYON",
    "tri": "",
    "role": "Top",
    "raw_end": "November 16, 2027",
    "contract": "2027-11-16"
+  },
+  {
+   "league": "LCS",
+   "player": "ruuxi",
+   "team": "LYON",
+   "tri": "",
+   "role": "LCS Head Coach",
+   "raw_end": "Day After Worlds 2027",
+   "contract": "Day After Worlds 2027"
+  },
+  {
+   "league": "LCS",
+   "player": "Oddie",
+   "team": "LYON",
+   "tri": "",
+   "role": "LCS Strategic Coach",
+   "raw_end": "Day After Worlds 2027",
+   "contract": "Day After Worlds 2027"
   },
   {
    "league": "LCS",
