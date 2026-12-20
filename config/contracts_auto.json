@@ -1,5 +1,5 @@
 {
- "fetched": 1797672807.1421041,
+ "fetched": 1797759739.6707215,
  "players": {
   "Cube": {
    "contract": "2027-11-16",
@@ -946,17 +946,22 @@
    "team": "GAM Esports",
    "league": "LCP"
   },
+  "Sylvie": {
+   "contract": "2027-11-16",
+   "team": "GAM Esports",
+   "league": "LCP"
+  },
+  "Callme": {
+   "contract": "2027-11-16",
+   "team": "GAM Esports",
+   "league": "LCP"
+  },
   "Artemis": {
    "contract": "2027-11-16",
    "team": "GAM Esports",
    "league": "LCP"
   },
   "Taki": {
-   "contract": "2027-11-16",
-   "team": "GAM Esports",
-   "league": "LCP"
-  },
-  "Gloryy": {
    "contract": "2027-11-16",
    "team": "GAM Esports",
    "league": "LCP"
@@ -1026,6 +1031,41 @@
    "team": "Team Secret Whales",
    "league": "LCP"
   },
+  "1Jiang": {
+   "contract": "2027-11-16",
+   "team": "CTBC Flying Oyster",
+   "league": "LCP"
+  },
+  "HongSuo": {
+   "contract": "2027-11-16",
+   "team": "CTBC Flying Oyster",
+   "league": "LCP"
+  },
+  "Shunn": {
+   "contract": "2027-11-16",
+   "team": "CTBC Flying Oyster",
+   "league": "LCP"
+  },
+  "Kino": {
+   "contract": "2027-11-16",
+   "team": "CTBC Flying Oyster",
+   "league": "LCP"
+  },
+  "2274": {
+   "contract": "2028-11-21",
+   "team": "CTBC Flying Oyster",
+   "league": "LCP"
+  },
+  "Chawy": {
+   "contract": "2027-11-16",
+   "team": "CTBC Flying Oyster",
+   "league": "LCP"
+  },
+  "Leaky": {
+   "contract": "2027-11-16",
+   "team": "CTBC Flying Oyster",
+   "league": "LCP"
+  },
   "Evi": {
    "contract": "2027-11-16",
    "team": "Fukuoka SoftBank HAWKS gaming",
@@ -1052,16 +1092,6 @@
    "league": "LCP"
   },
   "Tracy": {
-   "contract": "2026-11-17",
-   "team": "CTBC Flying Oyster Academy",
-   "league": "LCP"
-  },
-  "2274": {
-   "contract": "2028-11-14",
-   "team": "CTBC Flying Oyster Academy",
-   "league": "LCP"
-  },
-  "Leaky": {
    "contract": "2026-11-17",
    "team": "CTBC Flying Oyster Academy",
    "league": "LCP"
@@ -4948,6 +4978,24 @@
   },
   {
    "league": "LCP",
+   "player": "Sylvie",
+   "team": "GAM Esports",
+   "tri": "",
+   "role": "Jungle",
+   "raw_end": "November 16, 2027",
+   "contract": "2027-11-16"
+  },
+  {
+   "league": "LCP",
+   "player": "Callme",
+   "team": "GAM Esports",
+   "tri": "",
+   "role": "Mid",
+   "raw_end": "November 16, 2027",
+   "contract": "2027-11-16"
+  },
+  {
+   "league": "LCP",
    "player": "Artemis",
    "team": "GAM Esports",
    "tri": "",
@@ -4961,15 +5009,6 @@
    "team": "GAM Esports",
    "tri": "",
    "role": "Support",
-   "raw_end": "November 16, 2027",
-   "contract": "2027-11-16"
-  },
-  {
-   "league": "LCP",
-   "player": "Gloryy",
-   "team": "GAM Esports",
-   "tri": "",
-   "role": "Sub/Mid",
    "raw_end": "November 16, 2027",
    "contract": "2027-11-16"
   },
@@ -5137,12 +5176,75 @@
   },
   {
    "league": "LCP",
-   "player": "Arthur",
-   "team": "Ground Zero Gaming",
+   "player": "1Jiang",
+   "team": "CTBC Flying Oyster",
    "tri": "",
-   "role": "Team Manager",
-   "raw_end": "",
-   "contract": null
+   "role": "Top",
+   "raw_end": "November 16, 2027",
+   "contract": "2027-11-16"
+  },
+  {
+   "league": "LCP",
+   "player": "JunJia",
+   "team": "CTBC Flying Oyster",
+   "tri": "",
+   "role": "Jungle",
+   "raw_end": "November 16, 2027",
+   "contract": "2027-11-16"
+  },
+  {
+   "league": "LCP",
+   "player": "HongSuo",
+   "team": "CTBC Flying Oyster",
+   "tri": "",
+   "role": "Mid",
+   "raw_end": "November 16, 2027",
+   "contract": "2027-11-16"
+  },
+  {
+   "league": "LCP",
+   "player": "Shunn",
+   "team": "CTBC Flying Oyster",
+   "tri": "",
+   "role": "Bot",
+   "raw_end": "November 16, 2027",
+   "contract": "2027-11-16"
+  },
+  {
+   "league": "LCP",
+   "player": "Kino",
+   "team": "CTBC Flying Oyster",
+   "tri": "",
+   "role": "Support",
+   "raw_end": "November 16, 2027",
+   "contract": "2027-11-16"
+  },
+  {
+   "league": "LCP",
+   "player": "2274",
+   "team": "CTBC Flying Oyster",
+   "tri": "",
+   "role": "Support",
+   "raw_end": "November 21, 2028",
+   "contract": "2028-11-21"
+  },
+  {
+   "league": "LCP",
+   "player": "Chawy",
+   "team": "CTBC Flying Oyster",
+   "tri": "",
+   "role": "Head Coach",
+   "raw_end": "November 16, 2027",
+   "contract": "2027-11-16"
+  },
+  {
+   "league": "LCP",
+   "player": "Leaky",
+   "team": "CTBC Flying Oyster",
+   "tri": "",
+   "role": "Assistant Coach",
+   "raw_end": "November 16, 2027",
+   "contract": "2027-11-16"
   },
   {
    "league": "LCP",
