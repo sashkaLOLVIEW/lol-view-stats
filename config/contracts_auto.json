@@ -1,5 +1,5 @@
 {
- "fetched": 1797759739.6707215,
+ "fetched": 1797850992.3659883,
  "players": {
   "Cube": {
    "contract": "2027-11-16",
@@ -966,7 +966,12 @@
    "team": "GAM Esports",
    "league": "LCP"
   },
-  "Naul": {
+  "Cookie": {
+   "contract": "2027-11-16",
+   "team": "GAM Esports",
+   "league": "LCP"
+  },
+  "Jerry": {
    "contract": "2027-11-16",
    "team": "GAM Esports",
    "league": "LCP"
@@ -5014,10 +5019,19 @@
   },
   {
    "league": "LCP",
-   "player": "Naul",
+   "player": "Cookie",
    "team": "GAM Esports",
    "tri": "",
    "role": "Head Coach",
+   "raw_end": "November 16, 2027",
+   "contract": "2027-11-16"
+  },
+  {
+   "league": "LCP",
+   "player": "Jerry",
+   "team": "GAM Esports",
+   "tri": "",
+   "role": "Assistant Coach",
    "raw_end": "November 16, 2027",
    "contract": "2027-11-16"
   },
