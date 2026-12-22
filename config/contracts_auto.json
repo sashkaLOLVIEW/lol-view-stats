@@ -1,5 +1,5 @@
 {
- "fetched": 1797850992.3659883,
+ "fetched": 1797935977.2555768,
  "players": {
   "Cube": {
    "contract": "2027-11-16",
@@ -1416,6 +1416,41 @@
    "team": "Saigon MVK Academy",
    "league": "LCP"
   },
+  "Myrwn": {
+   "contract": "2027-11-15",
+   "team": "GIANTX",
+   "league": "LEC"
+  },
+  "Thayger": {
+   "contract": "2028-11-20",
+   "team": "GIANTX",
+   "league": "LEC"
+  },
+  "Feisty": {
+   "contract": "2027-11-15",
+   "team": "GIANTX",
+   "league": "LEC"
+  },
+  "HARPOON": {
+   "contract": "2027-11-15",
+   "team": "GIANTX",
+   "league": "LEC"
+  },
+  "Piero": {
+   "contract": "2027-11-15",
+   "team": "GIANTX",
+   "league": "LEC"
+  },
+  "Guilhoto": {
+   "contract": "Day after Worlds 2027",
+   "team": "GIANTX",
+   "league": "LEC"
+  },
+  "Rhuckz": {
+   "contract": "Day after Worlds 2027",
+   "team": "GIANTX",
+   "league": "LEC"
+  },
   "Lospa": {
    "contract": "2027-11-15",
    "team": "Fnatic",
@@ -1576,8 +1611,73 @@
    "team": "SK Gaming",
    "league": "LEC"
   },
-  "Naak Nako": {
+  "Adam": {
    "contract": "2027-11-15",
+   "team": "Shifters",
+   "league": "LEC"
+  },
+  "Daglas": {
+   "contract": "2027-11-15",
+   "team": "Shifters",
+   "league": "LEC"
+  },
+  "Kamiloo": {
+   "contract": "2027-11-15",
+   "team": "Shifters",
+   "league": "LEC"
+  },
+  "SamD": {
+   "contract": "2027-11-15",
+   "team": "Shifters",
+   "league": "LEC"
+  },
+  "Fleshy": {
+   "contract": "2027-11-15",
+   "team": "Shifters",
+   "league": "LEC"
+  },
+  "Edward": {
+   "contract": "Day after Worlds 2027",
+   "team": "Shifters",
+   "league": "LEC"
+  },
+  "Karot": {
+   "contract": "Day after Worlds 2027",
+   "team": "Shifters",
+   "league": "LEC"
+  },
+  "Gakgos": {
+   "contract": "2028-11-20",
+   "team": "Team Vitality",
+   "league": "LEC"
+  },
+  "Sheo": {
+   "contract": "2027-11-15",
+   "team": "Team Vitality",
+   "league": "LEC"
+  },
+  "Guti": {
+   "contract": "2027-11-15",
+   "team": "Team Vitality",
+   "league": "LEC"
+  },
+  "Jopa": {
+   "contract": "2028-11-20",
+   "team": "Team Vitality",
+   "league": "LEC"
+  },
+  "Targamas": {
+   "contract": "2027-11-15",
+   "team": "Team Vitality",
+   "league": "LEC"
+  },
+  "Wadi": {
+   "contract": "Day after Worlds 2028",
+   "team": "Team Vitality",
+   "league": "LEC"
+  },
+  "Reha": {
+   "contract": "Day after Worlds 2028",
    "team": "Team Vitality",
    "league": "LEC"
   },
@@ -1611,11 +1711,6 @@
    "team": "Solary",
    "league": "LEC"
   },
-  "Piero": {
-   "contract": "2026-11-16",
-   "team": "Solary",
-   "league": "LEC"
-  },
   "Xani": {
    "contract": "2027-11-14",
    "team": "Galions",
@@ -1626,27 +1721,12 @@
    "team": "Galions",
    "league": "LEC"
   },
-  "Thayger": {
-   "contract": "2026-11-16",
-   "team": "Galions",
-   "league": "LEC"
-  },
   "OMON": {
    "contract": "2026-11-16",
    "team": "Galions",
    "league": "LEC"
   },
-  "Harpoon": {
-   "contract": "2026-11-16",
-   "team": "Galions",
-   "league": "LEC"
-  },
   "Zoelys": {
-   "contract": "2026-11-16",
-   "team": "Galions",
-   "league": "LEC"
-  },
-  "Karot": {
    "contract": "2026-11-16",
    "team": "Galions",
    "league": "LEC"
@@ -1672,11 +1752,6 @@
    "league": "LEC"
   },
   "Yukino": {
-   "contract": "2026-11-16",
-   "team": "KCB",
-   "league": "LEC"
-  },
-  "Kamiloo": {
    "contract": "2026-11-16",
    "team": "KCB",
    "league": "LEC"
@@ -1894,11 +1969,6 @@
   "sPARKY": {
    "contract": "2026-11-16",
    "team": "BKR",
-   "league": "LEC"
-  },
-  "Adam": {
-   "contract": "2026-09-16",
-   "team": "ZYB Esport",
    "league": "LEC"
   },
   "SAKEN": {
@@ -2481,6 +2551,11 @@
    "team": "FlyQuest",
    "league": "LCS"
   },
+  "Naak Nako": {
+   "contract": "2029-11-19",
+   "team": "LYON",
+   "league": "LCS"
+  },
   "Inspired": {
    "contract": "2027-11-15",
    "team": "LYON",
@@ -2788,11 +2863,6 @@
   },
   "Curse": {
    "contract": "2027-11-15",
-   "team": "LOS",
-   "league": "LCS"
-  },
-  "Feisty": {
-   "contract": "2026-11-16",
    "team": "LOS",
    "league": "LCS"
   },
@@ -7368,6 +7438,69 @@
   },
   {
    "league": "LEC",
+   "player": "Myrwn",
+   "team": "GIANTX",
+   "tri": "GX",
+   "role": "TOP",
+   "raw_end": "15/11/2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Thayger",
+   "team": "GIANTX",
+   "tri": "",
+   "role": "JUNGLE",
+   "raw_end": "20/11/2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LEC",
+   "player": "Feisty",
+   "team": "GIANTX",
+   "tri": "",
+   "role": "MID",
+   "raw_end": "15/11/2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "HARPOON",
+   "team": "GIANTX",
+   "tri": "",
+   "role": "ADC",
+   "raw_end": "15/11/2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Piero",
+   "team": "GIANTX",
+   "tri": "",
+   "role": "SUPPORT",
+   "raw_end": "15/11/2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Guilhoto",
+   "team": "GIANTX",
+   "tri": "",
+   "role": "HEAD COACH",
+   "raw_end": "Day after Worlds 2027",
+   "contract": "Day after Worlds 2027"
+  },
+  {
+   "league": "LEC",
+   "player": "Rhuckz",
+   "team": "GIANTX",
+   "tri": "",
+   "role": "ASSISTANT COACH",
+   "raw_end": "Day after Worlds 2027",
+   "contract": "Day after Worlds 2027"
+  },
+  {
+   "league": "LEC",
    "player": "Lospa",
    "team": "Fnatic",
    "tri": "",
@@ -7656,12 +7789,129 @@
   },
   {
    "league": "LEC",
-   "player": "Naak Nako",
+   "player": "Adam",
+   "team": "Shifters",
+   "tri": "SHFT",
+   "role": "TOP",
+   "raw_end": "15/11/2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Daglas",
+   "team": "Shifters",
+   "tri": "",
+   "role": "JUNGLE",
+   "raw_end": "15/11/2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Kamiloo",
+   "team": "Shifters",
+   "tri": "",
+   "role": "MID",
+   "raw_end": "15/11/2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "SamD",
+   "team": "Shifters",
+   "tri": "",
+   "role": "ADC",
+   "raw_end": "15/11/2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Fleshy",
+   "team": "Shifters",
+   "tri": "",
+   "role": "SUPPORT",
+   "raw_end": "15/11/2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Edward",
+   "team": "Shifters",
+   "tri": "",
+   "role": "HEAD COACH",
+   "raw_end": "Day after Worlds 2027",
+   "contract": "Day after Worlds 2027"
+  },
+  {
+   "league": "LEC",
+   "player": "Karot",
+   "team": "Shifters",
+   "tri": "",
+   "role": "ASSISTANT COACH",
+   "raw_end": "Day after Worlds 2027",
+   "contract": "Day after Worlds 2027"
+  },
+  {
+   "league": "LEC",
+   "player": "Gakgos",
    "team": "Team Vitality",
    "tri": "VIT",
    "role": "TOP",
-   "raw_end": "November 15, 2027",
+   "raw_end": "20/11/2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LEC",
+   "player": "Sheo",
+   "team": "Team Vitality",
+   "tri": "",
+   "role": "JUNGLE",
+   "raw_end": "15/11/2027",
    "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Guti",
+   "team": "Team Vitality",
+   "tri": "",
+   "role": "MID",
+   "raw_end": "15/11/2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Jopa",
+   "team": "Team Vitality",
+   "tri": "",
+   "role": "ADC",
+   "raw_end": "20/11/2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LEC",
+   "player": "Targamas",
+   "team": "Team Vitality",
+   "tri": "",
+   "role": "SUPPORT",
+   "raw_end": "15/11/2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Wadi",
+   "team": "Team Vitality",
+   "tri": "",
+   "role": "HEAD COACH",
+   "raw_end": "Day after Worlds 2028",
+   "contract": "Day after Worlds 2028"
+  },
+  {
+   "league": "LEC",
+   "player": "Reha",
+   "team": "Team Vitality",
+   "tri": "",
+   "role": "ASSISTANT COACH",
+   "raw_end": "Day after Worlds 2028",
+   "contract": "Day after Worlds 2028"
   },
   {
    "league": "LEC",
