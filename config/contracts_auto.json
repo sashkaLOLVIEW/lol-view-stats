@@ -1,5 +1,5 @@
 {
- "fetched": 1798803701.322964,
+ "fetched": 1798886592.1878645,
  "players": {
   "Cube": {
    "contract": "2027-11-16",
@@ -1531,6 +1531,11 @@
    "team": "Movistar KOI",
    "league": "LEC"
   },
+  "Zest": {
+   "contract": "2027-11-15",
+   "team": "Natus Vincere",
+   "league": "LEC"
+  },
   "Rhilech": {
    "contract": "2027-11-15",
    "team": "Natus Vincere",
@@ -1541,7 +1546,7 @@
    "team": "Natus Vincere",
    "league": "LEC"
   },
-  "Larssen": {
+  "Supa": {
    "contract": "2027-11-15",
    "team": "Natus Vincere",
    "league": "LEC"
@@ -1556,8 +1561,28 @@
    "team": "Natus Vincere",
    "league": "LEC"
   },
+  "Gaax": {
+   "contract": "Day after Worlds 2027",
+   "team": "Natus Vincere",
+   "league": "LEC"
+  },
   "Tracyn": {
+   "contract": "2028-11-20",
+   "team": "Team Heretics",
+   "league": "LEC"
+  },
+  "Razork": {
    "contract": "2027-11-15",
+   "team": "Team Heretics",
+   "league": "LEC"
+  },
+  "Jackies": {
+   "contract": "2028-11-20",
+   "team": "Team Heretics",
+   "league": "LEC"
+  },
+  "Jun": {
+   "contract": "2028-11-20",
    "team": "Team Heretics",
    "league": "LEC"
   },
@@ -1573,6 +1598,11 @@
   },
   "Nukeduck": {
    "contract": "Day After Worlds 2027",
+   "team": "Team Heretics",
+   "league": "LEC"
+  },
+  "Kamikaze": {
+   "contract": "Day after Worlds 2028",
    "team": "Team Heretics",
    "league": "LEC"
   },
@@ -1596,6 +1626,26 @@
    "team": "Karmine Corp",
    "league": "LEC"
   },
+  "Kryze": {
+   "contract": "2027-11-15",
+   "team": "SK Gaming",
+   "league": "LEC"
+  },
+  "Zicssi": {
+   "contract": "2027-11-15",
+   "team": "SK Gaming",
+   "league": "LEC"
+  },
+  "3XA": {
+   "contract": "2027-11-15",
+   "team": "SK Gaming",
+   "league": "LEC"
+  },
+  "SlowQ": {
+   "contract": "2027-11-15",
+   "team": "SK Gaming",
+   "league": "LEC"
+  },
   "Own3r": {
    "contract": "Day After Worlds 2027",
    "team": "SK Gaming",
@@ -1603,11 +1653,6 @@
   },
   "Baguette": {
    "contract": "Day After Worlds 2027",
-   "team": "SK Gaming",
-   "league": "LEC"
-  },
-  "SlowQ": {
-   "contract": "2027-11-15",
    "team": "SK Gaming",
    "league": "LEC"
   },
@@ -1687,16 +1732,6 @@
    "league": "LEC"
   },
   "Dandan": {
-   "contract": "2026-11-16",
-   "team": "Solary",
-   "league": "LEC"
-  },
-  "Kryze": {
-   "contract": "2026-11-16",
-   "team": "Solary",
-   "league": "LEC"
-  },
-  "Zicssi": {
    "contract": "2026-11-16",
    "team": "Solary",
    "league": "LEC"
@@ -2584,11 +2619,6 @@
   "LautaLoval": {
    "contract": "Day After Worlds 2026",
    "team": "LEVIATÁN",
-   "league": "LCS"
-  },
-  "Zest": {
-   "contract": "2026-11-16",
-   "team": "LOS",
    "league": "LCS"
   },
   "Curse": {
@@ -7375,6 +7405,15 @@
   },
   {
    "league": "LEC",
+   "player": "Zest",
+   "team": "Natus Vincere",
+   "tri": "NAVI",
+   "role": "TOP",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
    "player": "Rhilech",
    "team": "Natus Vincere",
    "tri": "",
@@ -7393,10 +7432,19 @@
   },
   {
    "league": "LEC",
-   "player": "Larssen",
+   "player": "Karis",
    "team": "Natus Vincere",
    "tri": "",
    "role": "MID",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Supa",
+   "team": "Natus Vincere",
+   "tri": "",
+   "role": "ADC",
    "raw_end": "November 15, 2027",
    "contract": "2027-11-15"
   },
@@ -7420,12 +7468,48 @@
   },
   {
    "league": "LEC",
+   "player": "Gaax",
+   "team": "Natus Vincere",
+   "tri": "",
+   "role": "ASSISTANT COACH",
+   "raw_end": "Day after Worlds 2027",
+   "contract": "Day after Worlds 2027"
+  },
+  {
+   "league": "LEC",
    "player": "Tracyn",
    "team": "Team Heretics",
    "tri": "TH",
    "role": "TOP",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LEC",
+   "player": "Razork",
+   "team": "Team Heretics",
+   "tri": "",
+   "role": "JUNGLE",
    "raw_end": "November 15, 2027",
    "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Jackies",
+   "team": "Team Heretics",
+   "tri": "",
+   "role": "MID",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
+  },
+  {
+   "league": "LEC",
+   "player": "Jun",
+   "team": "Team Heretics",
+   "tri": "",
+   "role": "SUPPORT",
+   "raw_end": "November 20, 2028",
+   "contract": "2028-11-20"
   },
   {
    "league": "LEC",
@@ -7453,6 +7537,15 @@
    "role": "HEAD COACH",
    "raw_end": "Day After Worlds 2027",
    "contract": "Day After Worlds 2027"
+  },
+  {
+   "league": "LEC",
+   "player": "Kamikaze",
+   "team": "Team Heretics",
+   "tri": "",
+   "role": "ASSISTANT COACH",
+   "raw_end": "Day after Worlds 2028",
+   "contract": "Day after Worlds 2028"
   },
   {
    "league": "LEC",
@@ -7492,6 +7585,51 @@
   },
   {
    "league": "LEC",
+   "player": "Kryze",
+   "team": "SK Gaming",
+   "tri": "SK",
+   "role": "TOP",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Zicssi",
+   "team": "SK Gaming",
+   "tri": "",
+   "role": "JUNGLE",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "Lospa",
+   "team": "SK Gaming",
+   "tri": "",
+   "role": "SUPPORT",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "3XA",
+   "team": "SK Gaming",
+   "tri": "",
+   "role": "ADC",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
+   "player": "SlowQ",
+   "team": "SK Gaming",
+   "tri": "",
+   "role": "MID",
+   "raw_end": "November 15, 2027",
+   "contract": "2027-11-15"
+  },
+  {
+   "league": "LEC",
    "player": "Own3r",
    "team": "SK Gaming",
    "tri": "",
@@ -7507,15 +7645,6 @@
    "role": "ASSISTANT COACH",
    "raw_end": "Day After Worlds 2027",
    "contract": "Day After Worlds 2027"
-  },
-  {
-   "league": "LEC",
-   "player": "SlowQ",
-   "team": "SK Gaming",
-   "tri": "",
-   "role": "MID",
-   "raw_end": "November 15, 2027",
-   "contract": "2027-11-15"
   },
   {
    "league": "LEC",
